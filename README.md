@@ -120,7 +120,3 @@ Wireshark was not used for this scan. It can complement Nmap by showing the pack
 ## 14. Conclusion
 
 The scan found four hosts and four open TCP ports. The services on `192.168.25.1`, particularly MySQL, should be reviewed and restricted if not required.
-
-## 15. Disclaimer
-
-This work is for educational purposes. Scan only systems and networks that you own or are authorized to test. The results reflect the virtual network at the time of scanning, and only 1,000 common TCP ports per host were checked.
